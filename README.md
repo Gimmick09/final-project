@@ -31,3 +31,8 @@ https://huggingface.co/ourafla/mental-health-bert-finetuned
 
 Google Gemini 3.5 Flash is used to assist with code generation and debugging. All AI-generated output were reviewed and modified when necessary by the author. The author retain responsbility of the final code, analysis, interpretation of results and conclusion presented in this project.
 
+
+## How to run the code
+
+Upload the ipynb to GoogleColab and run with GPU runtime
+
