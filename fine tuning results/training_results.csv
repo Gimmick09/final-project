@@ -1,0 +1,2 @@
+Configuration,Learning Rate,Weight Decay,Test Loss,Test Accuracy
+"Config 1 (epochs 3, 1e-5)",1e-05,0.01,0.32291287183761597,0.9144736842105263
