@@ -1,3 +1,5 @@
+# Group - 18
+
 # Project Description
 
 The goal of this project to classify the state of the patient mental health based on the text they post on social media using a suitable dataset and a pre-trained model. This project is not for actual mental health diagnosis and only for to assist in studying data science and sentiment analysis. For actual mental health diagnosis, please consult with the professionals.
